@@ -2,6 +2,8 @@
 
 Firmware experimental para Baofeng DM-32/DM-32UV.
 
+Idiomas: [English](README.en.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
+
 > **ADVERTENCIA IMPORTANTE**
 >
 > Esta versión no es oficial ni estable. Es software experimental y se
