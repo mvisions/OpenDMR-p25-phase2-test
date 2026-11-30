@@ -50,6 +50,11 @@ La release incluye [tools.zip](tools.zip) con herramientas auxiliares creadas
 para verificar el firmware, ejecutar los tests host y generar informes para
 GitHub Issues.
 
+También se incluye [OpenDMR CPS](cps/opendmr-cps.html). Se abre directamente
+con Chrome o Edge y permite leer y escribir el codeplug, canales, zonas y
+configuración compatible. El CPS no sustituye la copia de seguridad ni las
+instrucciones de recuperación; comprueba el SHA-256 antes de usarlo.
+
 Comprueba siempre la suma SHA-256 antes de instalar:
 
 ```text

@@ -149,3 +149,19 @@ La release incluye `tools.zip` con herramientas creadas para esta prueba:
 
 No se incluyen herramientas propietarias, credenciales, claves ni programas
 de terceros.
+
+## CPS
+
+La release incluye [OpenDMR CPS](cps/opendmr-cps.html), una aplicación web
+autocontenida que se abre con Chrome o Edge. Permite leer y escribir el
+codeplug, canales, zonas y configuración compatible mediante el cable de
+programación.
+
+El CPS no elimina la obligación de hacer una copia completa de las dos
+memorias Flash antes de actualizar. Para escribir firmware, utiliza únicamente
+el procedimiento compatible con el modelo y las herramientas de recuperación
+descritas en las instrucciones del proyecto. Verifica siempre la suma:
+
+```text
+1ea5516d1e775dbb1a834aecf232b0d4fd34829c6b99afe9016430e31c17dc21  cps/opendmr-cps.html
+```
