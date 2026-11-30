@@ -46,6 +46,10 @@ También se incluye el binario sin la cabecera del paquete:
 firmware/opendmr.bin
 ```
 
+La release incluye [tools.zip](tools.zip) con herramientas auxiliares creadas
+para verificar el firmware, ejecutar los tests host y generar informes para
+GitHub Issues.
+
 Comprueba siempre la suma SHA-256 antes de instalar:
 
 ```text

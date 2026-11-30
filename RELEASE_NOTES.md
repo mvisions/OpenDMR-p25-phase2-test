@@ -137,3 +137,15 @@ Incluye, si es posible:
 No publiques números de serie, claves, datos personales ni copias privadas del
 CPS. Una confirmación de Phase 2 debe demostrar que la señal es TDMA Phase 2
 y no Phase 1.
+
+## Herramientas auxiliares
+
+La release incluye `tools.zip` con herramientas creadas para esta prueba:
+
+- `verify_firmware.sh`: verifica las sumas SHA-256 de los binarios.
+- `run_host_tests.sh`: ejecuta los tests host P25 si se dispone del árbol
+  fuente local.
+- `new_issue_report.sh`: genera una plantilla de informe para GitHub Issues.
+
+No se incluyen herramientas propietarias, credenciales, claves ni programas
+de terceros.
